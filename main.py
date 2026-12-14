@@ -12,6 +12,7 @@ TEXT = (
 
 
 def main():
+    # A single sendable sentence, no paragraph, no list.
     assert "\n" not in TEXT and len(TEXT) <= 200, len(TEXT)
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
